@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 RedPulse & KAMEHb
 
-<!--
-**RedKAMEHb/RedKAMEHb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We are a team of two programmers. This GitHub account is dedicated to releasing **mods, programming tools, and bug fixes/patches**.
 
-Here are some ideas to get you started:
+## 👨‍💻 Team & Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**RedPulse**
+*   Rust
+*   C++
+*   C#
+*   Python
+
+**KAMEHb**
+*   Electron
+*   Lua
+
+## 🛠 What we do
+*   **Mods:** Creating and maintaining game modifications.
+*   **Programming:** Developing tools and software.
+*   **Fixes:** Releasing patches and bug fixes.
+
+---
+📫 **Contact us:** redkamehb@gmail.com
