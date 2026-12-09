@@ -54,5 +54,6 @@
 <hr style="border: 1px solid #cc0000;">
 
 <p align="center">
-  📫 <b>Contact us:</b> [Add your Telegram/Email here]
+  📫 <b>Contact us:</b> redkamehb@gmail.com
+
 </p>
